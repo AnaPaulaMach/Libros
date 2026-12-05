@@ -8,7 +8,10 @@
 **Topics:** Why legacy systems exist, cycles of technology, what "modernizing" really means
 
 ### My Thoughts & Opinions:
-- 
+- Contexto historico y algunos conceptos generales, un poco denso
+- Alignable Differences: Se pueden comparar con otra solucion, ej mas rapido, mas pequenio, mas barato
+- vs
+- NonAlignable Differences: No se pueden comparar con una solucion que ya exista, no hay punto de referencia
 
 ---
 
