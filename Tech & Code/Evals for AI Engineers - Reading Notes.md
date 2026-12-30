@@ -19,7 +19,7 @@
 - Application: integrar el modelo a un workflow
 
 - **Three Gulfs framework**
-- Tres lugares donde el desarrollo tiende a romperse (Comprensión, especificación y generalización)
+  - Tres lugares donde el desarrollo tiende a romperse (Comprensión, especificación y generalización)
 
 ---
 
