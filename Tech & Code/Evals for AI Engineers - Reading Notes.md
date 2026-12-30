@@ -12,7 +12,14 @@
 **Topics:** Purpose of evals, gaps in agent development, iterative evaluation workflow
 
 ### My Thoughts & Opinions:
-- 
+- Habla de un caso donde el bot de una aerolinea respondio mal y les hicieron un juicio (Por eso no me gustan ese tipo de bots)
+- Perplexity: The average negative loglikelihood per token on hekd-out text (Si es baja signfiica que el modelo es menos sorpoendido por data que no vio)
+- Pretraining: es lo que conocemos de cero ahi se mide perplexity y todo lo relacionado con tokens pero abstracto
+- Posttraining: takes a pretrained model and adapts it for  practical use. Incluye finetuning con ejemplos y preferencias (da ejemplos con respuestas)
+- Application: inttegrar el modelo a un workflow
+
+- **Three Gulfs framework**
+- Tres luegares donde el desarollo tiende a romperse (Comprension, specificacion y gernealizacion)
 
 ---
 
